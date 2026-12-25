@@ -1,0 +1,10 @@
+/* The colours and the curve every component uses. Change them to yours. */
+@theme static {
+  --color-paper: #f6f1ee;
+  --color-ink: #232742;
+  --color-slate: #595b6e;
+  --color-line: #d4d1d3;
+  --color-sky: #4662ac;
+  --color-alert: #b3261e;
+  --ease-soft: cubic-bezier(0.23, 1, 0.32, 1);
+}
