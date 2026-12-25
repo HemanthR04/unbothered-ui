@@ -1,10 +1,20 @@
 # Unbothered UI
 
-React components and animations to copy into your own project. They need React 19 and Tailwind CSS 4, and nothing else.
+React components and animations to add to your own project. They need React 19 and Tailwind CSS 4, and nothing else.
 
 See them all moving at [unbothered.studio/library](https://unbothered.studio/library).
 
 ## How to use it
+
+Run one command for each piece you want. For the button:
+
+```bash
+npx shadcn@latest add https://www.unbothered.studio/r/button.json
+```
+
+It adds the file to `components/unbothered` and the colours to your CSS. Swap `button` for the name of any file below, without the `.tsx`. The command uses the shadcn tool, which offers to set itself up the first time.
+
+To do it by hand instead:
 
 1. Paste [theme.css](theme.css) into your main CSS file, under the Tailwind import. Swap in your own colours.
 2. Copy the file you want into your project and import it. Each one stands alone.

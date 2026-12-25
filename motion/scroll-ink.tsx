@@ -1,9 +1,10 @@
-// MIT License. (c) 2026 Hemanth R and Studio Unbothered. https://unbothered.studio/library
 type ScrollInkProps = {
   /** Plain text. A sentence or two reads best. */
   children: string;
   className?: string;
 };
+
+// MIT License. (c) 2026 Hemanth R and Studio Unbothered. https://unbothered.studio/library
 
 // Scroll-driven CSS. Browsers without it, and people who ask for less motion,
 // get the text in full ink from the start.

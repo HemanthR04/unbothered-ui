@@ -1,5 +1,6 @@
-// MIT License. (c) 2026 Hemanth R and Studio Unbothered. https://unbothered.studio/library
 import type { ReactNode } from "react";
+
+// MIT License. (c) 2026 Hemanth R and Studio Unbothered. https://unbothered.studio/library
 
 type MarqueeProps = {
   children: ReactNode;

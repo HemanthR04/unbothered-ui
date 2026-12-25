@@ -1,5 +1,6 @@
-// MIT License. (c) 2026 Hemanth R and Studio Unbothered. https://unbothered.studio/library
 import type { ComponentProps, ReactNode } from "react";
+
+// MIT License. (c) 2026 Hemanth R and Studio Unbothered. https://unbothered.studio/library
 
 type Look = {
   variant?: "solid" | "outline" | "quiet";

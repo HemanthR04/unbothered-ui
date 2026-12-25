@@ -1,5 +1,5 @@
-// MIT License. (c) 2026 Hemanth R and Studio Unbothered. https://unbothered.studio/library
 "use client";
+// MIT License. (c) 2026 Hemanth R and Studio Unbothered. https://unbothered.studio/library
 
 import { useEffect, useRef, type ReactNode } from "react";
 
