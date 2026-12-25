@@ -19,15 +19,22 @@ export function Citation({ number, href, title, source, quote }: CitationProps) 
   const [open, setOpen] = useState(false);
   const card = useRef<HTMLSpanElement>(null);
 
-  // Slide the card sideways if it would hang off the screen.
+  // Slide the card sideways if the screen, or a box that clips, would cut it off.
   useEffect(() => {
     const el = card.current;
     if (!open || !el) return;
     el.style.marginLeft = "0px";
     const { left, right } = el.getBoundingClientRect();
-    const over = right - (document.documentElement.clientWidth - 12);
-    if (left < 12) el.style.marginLeft = `${12 - left}px`;
-    else if (over > 0) el.style.marginLeft = `${-over}px`;
+    let min = 12;
+    let max = document.documentElement.clientWidth - 12;
+    for (let box = el.parentElement; box && box !== document.body; box = box.parentElement) {
+      if (getComputedStyle(box).overflowX === "visible") continue;
+      const edge = box.getBoundingClientRect();
+      min = Math.max(min, edge.left + 8);
+      max = Math.min(max, edge.right - 8);
+    }
+    if (left < min) el.style.marginLeft = `${min - left}px`;
+    else if (right > max) el.style.marginLeft = `${Math.max(max - right, min - left)}px`;
 
     const onKey = (event: KeyboardEvent) => {
       if (event.key === "Escape") setOpen(false);
